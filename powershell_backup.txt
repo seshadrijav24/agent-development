@@ -1,0 +1,131 @@
+cd ..
+git status
+cd ..
+git status
+python -v
+py -v
+python --version
+node -v
+npm -v
+npm --version
+npm install -g npm@latest
+npm -v
+npm -version
+npm --version
+node -v
+npm -v
+npm --version
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+npm --version
+python Functions.py
+python Functions.
+python Functions.py
+python -m venv venv
+ venv\Scripts\activate
+pip -m install -r requirements.txt
+python -m pip install -r requirements.txt
+python app.py
+ venv\Scripts\activate
+python app.py
+clear
+pip -m install -r .\requirements.txt
+pip install -r requirements.txt
+python -m streamlit run app.py
+python3 --version
+python --version
+code --help
+python Test.py
+python -m venv venv
+\venv\Scripts\activate
+python -m venv venv
+venv\Scripts\activate
+python Test.py
+python -m venv venv
+venv\Scripts\activate
+python -n pip install -r .\requirements.txtuirements.txt
+python -n pip install -r .\requirements.txt
+python -m pip install -r requirements.txt
+python Test.py
+python -m venv venv
+venv\Scripts\activate
+python Test.py
+python -m pip install -r requirements.txt
+python -m venv venv
+python -m pip install -r requirements.txt
+python -m venv venv
+python -m pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+npm install
+npm dev
+npm run dev
+uvicorn app.main:app --reload --port 8000
+npm run dev
+venv\Scripts\activate
+uvicorn app.main:app --reload --port 8000
+npm create vite@latest
+uvicorn app.main:app --reload --port 8000
+ssh -i "C:\Users\ADMIN\Downloads\royo.pem" ubuntu@YOUR_PUBLIC_IP
+ssh -i "C:\Users\ADMIN\Downloads\royo.pem" ubuntu@52.65.136.157
+Test-NetConnection 52.65.136.157 -Port 22
+ssh -i "C:\Users\ADMIN\Downloads\royo.pem" ubuntu@52.65.136.157
+\venv\Scripts\activate
+venv\Scripts\activate
+uvicorn app.main:app --reload --port 8000
+npm run dev
+venv\Scripts\activate
+uvicorn app.main:app --reload --port 8000
+venv\Scripts\activate
+uvicorn app.main:app --reload --port 8000
+git branch
+git branch -a
+venv\Scripts\activate
+python -m venv venv
+venv\Scripts\activate
+python -m pip install -r requirements.txt
+npm run dev
+node --version
+cd ..
+npm create vite@latest
+npm run dev
+\venv\Scripts\activate
+venv\Scripts\activate
+uvicorn main:app --reload --port 8000
+venv\Scripts\activate
+uvicorn main:app --reload --port 8000
+python -m pip install -r requirements.txt
+venv\Scripts\activate
+python -m pip install -r requirements.txt
+uvicorn main:app --reload --port 8000
+python -m uvicorn agent:app --reload --port 8000
+python agent.py
+clear
+python agent.py
+npm run dev
+python agent.py
+ssh -i vpro-server.pem ubuntu@16.176.7.109
+chmod 400 vpro-server.pem
+dir vpro-server.pem
+Mode                 LastWriteTime         Length Name                                                                    
+----                 -------------         ------ ----                                                                    `
+-a----        16-11-2026  10.55 PM           1674 vpro-server.pem   
+icacls.exe "vpro-server.pem" /inheritance:r
+icacls.exe "vpro-server.pem" /remove:g "Authenticated Users" "Users" "Everyone"
+icacls.exe "vpro-server.pem" /grant:r "${env:USERDOMAIN}\${env:USERNAME}:R"
+icacls.exe "vpro-server.pem"
+ssh -i "D:\Workspace\Python\agent-development\vpro-server.pem" ubuntu@16.176.7.109
+git --version
+ssh -i "D:\Workspace\Python\agent-development\vpro-server.pem" ubuntu@16.176.7.109
+Get-History
+Get-History | Select-Object -ExpandProperty CommandLine | Out-File "D:\Workspace\Python\agent-development\powershell_backup.txt"
+(Get-PSReadLineOption).HistorySavePath
+Get-Content (Get-PSReadLineOption).HistorySavePath
+Copy-Item (Get-PSReadLineOption).HistorySavePath "D:\Workspace\Python\agent-development\powershell_backup.txt"
+ssh -i vpro-server.pem ubuntu@16.176.7.109
+ssh -i "D:\Workspace\Python\agent-development\vpro-server.pem" ubuntu@16.176.7.109
+exit
+Get-History
+Get-History | Select-Object -ExpandProperty CommandLine | Out-File "D:\Workspace\Python\agent-development\powershell_backup.txt"
+(Get-PSReadLineOption).HistorySavePath
+Get-Content (Get-PSReadLineOption).HistorySavePath
+Copy-Item (Get-PSReadLineOption).HistorySavePath "D:\Workspace\Python\agent-development\powershell_backup.txt"
+---------------------------------jenkins 5d94fb9e60884dd3b799d10098e0392f-------------------------------
